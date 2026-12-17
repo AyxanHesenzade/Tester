@@ -21,7 +21,8 @@ Keçmək praktiki olaraq mümkün deyil — riyazi hesab:
 - 35 gedişdə gələn fiqurlarla taxtaya qoyula bilən **maks. xana: ~92** + başlanğıcda dolu **11** = **~103**
 - 11 xətt silmək üçün lazım olan: **11 × 10 = 110 xana**
 - Çatışmazlıq yalnız sətir+sütunun **eyni anda** silinməsi (kəsişmə xanası iki dəfə sayılır) ilə ödənə bilər — bunun ən azı 7–8 dəfə və heç bir xana israf olmadan baş verməsi lazımdır.
-- Kompüter axtarışı (beam search, 20 000 vəziyyətə qədər, 5 müxtəlif heuristika) heç bir həll tapmadı.
+- Kompüter axtarışı (beam search, 20 000 vəziyyətə qədər, 8 müxtəlif heuristika) heç bir həll tapmadı.
+  **Ən yaxşı nəticə: 35 gedişdə 11 xətdən 9-u** — xana çatışmazlığı hesabı ilə üst-üstə düşür.
 
 ## Kök səbəb (koddan, `game.js` → `createLevelConfig`)
 ```js

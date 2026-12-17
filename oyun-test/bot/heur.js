@@ -13,6 +13,8 @@ function evaluate(s) {
     h += HEUR === "D" ? n * n : n * n * n;
   }
   if (HEUR === "B") h -= filled * PEN;
+  // E: qoyulan xana sayını mükafatla (böyük fiqurlara üstünlük → az israf)
+  if (HEUR === "E") h += ((s.score - s.cleared * 100) / 5) * PEN;
   if (HEUR === "D") {
     // D: taxtanı açıq saxla — dolu xana və tək boşluq (4 tərəfi bağlı) cəriməsi
     h -= filled * PEN;

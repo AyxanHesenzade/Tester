@@ -131,3 +131,35 @@ ekranda:
 2026-12-17T13:32:12.784Z Level 51: 32 gediş, gözlənilən 2⭐, ekranda 2⭐, xal 1905
 2026-12-17T13:33:58.041Z Level 52: 32 gediş, gözlənilən 2⭐, ekranda 2⭐, xal 1905
 2026-12-17T13:35:57.934Z Level 53: 35 gediş, gözlənilən 2⭐, ekranda 2⭐, xal 2050
+2026-12-17T13:37:56.906Z Level 54: 35 gediş, gözlənilən 2⭐, ekranda 2⭐, xal 2035
+2026-12-17T13:39:49.669Z Level 55: 35 gediş, gözlənilən 2⭐, ekranda 2⭐, xal 2070
+2026-12-17T13:41:49.487Z Level 56: 37 gediş, gözlənilən 2⭐, ekranda 2⭐, xal 2065
+2026-12-17T13:43:54.081Z Level 57: 39 gediş, gözlənilən 2⭐, ekranda 2⭐, xal 2205
+2026-12-17T13:44:31.867Z   gediş 8: taxta fərqlidir
+gözlənilən:
+.........#
+....#.#...
+......#.#.
+.#........
+.........#
+......#...
+..........
+........#.
+........#.
+..#.....##
+ekranda:
+.........#
+....#.#...
+......#.#.
+.#........
+.........#
+......#...
+...###....
+...####.#.
+........#.
+..#..#..##
+2026-12-17T13:44:31.868Z Level 58: ayrı düşdü — Levels səhifəsindən yenidən açılır (cəhd 1)
+2026-12-17T13:46:57.565Z Level 58: 38 gediş, gözlənilən 2⭐, ekranda 2⭐, xal 2195
+2026-12-17T13:49:04.946Z Level 59: 37 gediş, gözlənilən 2⭐, ekranda 2⭐, xal 2195
+2026-12-17T13:51:15.984Z Level 60: 39 gediş, gözlənilən 2⭐, ekranda 2⭐, xal 2345
+2026-12-17T13:53:06.878Z Level 61: 33 gediş, gözlənilən 2⭐, ekranda 2⭐, xal 2330

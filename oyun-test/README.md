@@ -63,3 +63,35 @@ Fayldakı dəyərləri (məs. `Level_1_Stars`) `3` etsək, oyun açılanda büt�
 ## Tester qeydi (müsahibə üçün)
 Ulduzların lokal fayldan asanlıqla dəyişdirilə bilməsi — **"Client-side data is not protected"**.
 Offline oyunda severity: **Low**. Online reytinq/mükafat olsaydı: **High**.
+
+---
+
+# Mərhələ 2: Real oyun bot ilə (17.12.2026)
+
+## Vəziyyət (dayandırılıb)
+- Telefonda **orijinal oyun + bir dəfəlik bərpa** (1–39 real nəticələr, 40 açıldı) quraşdırılıb.
+- Bot **1–39** və **41–61** raundlarını real oynayıb. Növbəti: **62**.
+- 40 və 100 keçilməzdir → `BUG_LEVEL_40.md`.
+- Ekran şəkilləri: `ekranlar/level-XXX.png`, log: `bot/run-log.txt`.
+
+## Evdə davam etmək
+1. Telefonu qoş (USB debugging, Allow).
+2. Oyunda Level 62-ni aç (oyun ekranı görünsün).
+3. Terminalda:
+   ```
+   cd "oyun-test/bot"
+   node run.js 62 99
+   ```
+   Bot hər raundu oynayır, ekran şəkli çəkir, NEXT LEVEL basır. 100-də həll yoxdur.
+
+## Fayllar (bot/)
+| Fayl | Nə edir |
+|---|---|
+| `sim.js` | Oyun məntiqinin dəqiq surəti (game.js-dən) |
+| `solve.js` + `heur.js` | Beam search — həlləri tapır → `solutions.json` |
+| `play.js` | Gedişləri telefonda edir (motionevent), taxtanı ekrandan oxuyub yoxlayır |
+| `run.js` | Raundları ardıcıl oynayır, reklamı bağlayır, ilişəndə raundu yenidən açır |
+| `diag.js` | Axtarış diaqnostikası |
+
+## Sonra (istəyə görə)
+- 1⭐/2⭐ raundlar üçün güclü axtarış (3⭐ üçün) → yenidən oynamaq (oyun ən yaxşı nəticəni saxlayır).
