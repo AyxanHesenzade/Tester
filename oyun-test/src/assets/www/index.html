@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: https://ssl.gstatic.com; script-src 'self' 'unsafe-eval'; style-src 'self'; img-src 'self' data: content:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self';">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+
+    <title>BLOCK MATCH</title>
+
+    <link rel="stylesheet" href="./css/index.css">
+
+</head>
+
+
+<body>
+
+    <div
+        id="startup-splash"
+        class="startup-splash"
+        aria-hidden="true">
+        <img
+            id="startup-splash-image"
+            class="startup-splash__image"
+            src="./img/splash.png"
+            alt=""
+            fetchpriority="high"
+            draggable="false">
+    </div>
+
+    <canvas id="game"></canvas>
+
+
+   <script src="cordova.js"></script>
+   <script src="./js/startup-splash.js"></script>
+   <script src="./js/app-state.js"></script>
+   <script src="./js/ad-config.js"></script>
+   <script src="./js/ad-service.js"></script>
+   <script src="./js/index.js"></script>
+
+
+</body>
+
+</html>

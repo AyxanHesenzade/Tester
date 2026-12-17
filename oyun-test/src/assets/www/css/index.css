@@ -1,0 +1,70 @@
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #010117;
+}
+
+canvas {
+    display: block;
+    touch-action: none;
+}
+
+.startup-splash {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: grid;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #010117;
+    opacity: 1;
+    pointer-events: auto;
+    transition:
+        opacity 420ms ease,
+        visibility 0s linear 420ms;
+    visibility: visible;
+}
+
+.startup-splash::before {
+    position: absolute;
+    inset: -32px;
+    content: "";
+    background:
+        linear-gradient(rgba(1, 1, 23, 0.18), rgba(1, 1, 23, 0.18)),
+        url("../img/splash.png") center / cover no-repeat;
+    filter: blur(24px) brightness(0.58) saturate(1.15);
+    transform: scale(1.08);
+}
+
+.startup-splash__image {
+    position: relative;
+    z-index: 1;
+    display: block;
+    align-self: stretch;
+    justify-self: stretch;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+.startup-splash.is-hiding {
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+}
+
+.startup-splash[hidden] {
+    display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .startup-splash {
+        transition: none;
+    }
+}

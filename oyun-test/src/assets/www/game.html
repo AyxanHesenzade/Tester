@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: https://ssl.gstatic.com; script-src 'self' 'unsafe-eval'; style-src 'self'; img-src 'self' data: content:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self';" />
+    <link rel="icon" href="data:," />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Block Maker — 100 Levels</title>
+    <link rel="stylesheet" href="./css/game.css" />
+  </head>
+  <body>
+    <canvas id="game" aria-label="Block Maker game board"></canvas>
+    <div
+      id="levelEntryStatus"
+      class="level-entry-status"
+      role="status"
+      aria-live="polite"
+    >
+      <span class="level-entry-spinner" aria-hidden="true"></span>
+      <span id="levelEntryStatusText">Preparing level…</span>
+    </div>
+    <script src="cordova.js"></script>
+    <script src="./js/app-state.js"></script>
+    <script src="./js/ad-config.js"></script>
+    <script src="./js/ad-service.js"></script>
+    <script src="./js/level-entry.js"></script>
+  </body>
+</html>

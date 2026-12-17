@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: https://ssl.gstatic.com; script-src 'self' 'unsafe-eval'; style-src 'self'; img-src 'self' data: content:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self';" />
+    <link rel="icon" href="data:," />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+    />
+    <title>Block Maker — Level Complete</title>
+    <link rel="stylesheet" href="./css/level-complete.css" />
+  </head>
+  <body>
+    <main
+      class="card"
+      id="resultCard"
+      aria-label="Level completion results"
+    >
+      <div class="badge" id="level">LEVEL</div>
+      <h1 id="resultTitle">LEVEL COMPLETE!</h1>
+      <div class="sub" id="subtitle">
+        Great job! You are ready for the next level.
+      </div>
+
+      <div class="stars" id="stars" aria-label="Earned stars"></div>
+
+      <div class="info">
+        <div class="box">
+          <div class="label" id="scoreLabel">SCORE</div>
+          <div class="value" id="score">0</div>
+        </div>
+        <div class="box">
+          <div class="label" id="starsLabel">STARS</div>
+          <div class="value" id="starCount">0/3</div>
+        </div>
+      </div>
+
+      <button id="nextButton" class="next" type="button">NEXT LEVEL</button>
+      <button id="retryButton" class="retry" type="button">PLAY AGAIN</button>
+      <button id="levelsButton" class="level-select" type="button">
+        LEVEL SELECT
+      </button>
+    </main>
+
+    <script src="cordova.js"></script>
+    <script src="./js/app-state.js"></script>
+    <script src="./js/ad-config.js"></script>
+    <script src="./js/ad-service.js"></script>
+    <script src="./js/level-complete.js"></script>
+  </body>
+</html>

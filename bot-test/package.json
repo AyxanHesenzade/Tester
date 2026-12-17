@@ -1,0 +1,19 @@
+{
+  "name": "bot-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:ts": "tsx bot_test.ts",
+    "test:py": "python bot_test.py"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0",
+    "undici": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

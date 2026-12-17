@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: https://ssl.gstatic.com; script-src 'self' 'unsafe-eval'; style-src 'self'; img-src 'self' data: content:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self';" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Block Maker — Game Over</title>
+    <link rel="stylesheet" href="./css/game-over.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div
+        class="card"
+        id="resultCard"
+        role="main"
+        aria-label="Game over results"
+      >
+        <div class="title" id="resultTitle">YOU LOST!</div>
+
+        <div class="subtitle" id="reason"></div>
+
+        <div class="info">
+          <div class="row">
+            <span class="label" id="levelLabel">LEVEL</span>
+            <span class="value" id="level"></span>
+          </div>
+
+          <div class="row">
+            <span class="label" id="scoreLabel">SCORE</span>
+            <span class="value" id="score"></span>
+          </div>
+        </div>
+
+        <div
+          class="stars"
+          id="stars"
+          aria-label="No progress stars earned"
+        >☆☆☆</div>
+
+        <div class="best" id="best"></div>
+
+        <button id="retryButton" type="button">PLAY AGAIN</button>
+        <button id="levelsButton" class="secondary" type="button">
+          LEVEL SELECT
+        </button>
+      </div>
+    </div>
+
+    <script src="cordova.js"></script>
+    <script src="./js/app-state.js"></script>
+    <script src="./js/ad-config.js"></script>
+    <script src="./js/ad-service.js"></script>
+    <script src="./js/game-over.js"></script>
+  </body>
+</html>
